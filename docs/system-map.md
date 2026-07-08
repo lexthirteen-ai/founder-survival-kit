@@ -28,4 +28,6 @@ Building was never the wall. Distribution was. `first-ten-users` makes distribut
 
 Sense a pain, solve it with a thin skill, show the work in public, and that public work compounds into audience and trust. Audience and trust are the one asset a clone cannot copy in a weekend, so the same loop that solves the founder's pains also builds their moat.
 
+The loop also grows the kit itself. When the miner keeps surfacing a pain that no tier 2 or 3 skill covers, it writes a proposal for the next skill (`skills/founder-pain-miner/data/skill-proposals.md`), so the set of skills expands the same way everything else here works: from evidence, not guesses.
+
 That is why the arrow returns to the top. The system feeds itself.

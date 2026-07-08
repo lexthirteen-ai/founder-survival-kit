@@ -26,7 +26,7 @@ See [docs/system-map.md](docs/system-map.md) for the full walkthrough and diagra
 ## The skills
 
 ### Tier 1 · sense
-- **[founder-pain-miner](skills/founder-pain-miner)** — weekly, reads founder subreddits, ranks the recurring pains, and turns them into content angles and keyword ideas. The sensor that tells you what to work on.
+- **[founder-pain-miner](skills/founder-pain-miner)** — weekly, reads founder subreddits, ranks the recurring pains, and turns them into content angles and keyword ideas. The sensor that tells you what to work on, and when it keeps finding a pain nothing in the kit covers, it proposes the kit's next skill.
 
 ### Tier 2 · build it without losing or breaking it
 - **[save-your-work](skills/save-your-work)** — a fifteen-minute safety net so a bad afternoon never costs you a project.
@@ -69,3 +69,5 @@ Built by [charmthirteen](https://charmthirteen.com), generalized from frameworks
 ## Status
 
 Early release. Every skill has been validated by hand, but this is young — expect rough edges, and open an issue if one snags you.
+
+The kit is also built to grow. The miner's fourth disposition proposes a new skill whenever a high-scoring pain keeps recurring and nothing in tier 2 or 3 covers it, so the set of nine is a starting lineup, not a ceiling.

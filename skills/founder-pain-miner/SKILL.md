@@ -5,8 +5,9 @@ description: >
   set of subreddits (defaults: r/vibecoding, r/SaaS, r/AI_Agents), pulls the past 7 days of top and
   rising posts, clusters them into recurring pain themes, ranks by frequency plus recency plus
   cross-community recurrence, and returns a ranked report of 5-8 themes. Each theme gets a disposition
-  (content angle, keyword idea, or promote-your-own-thing) and a drafted artifact. Use when you want a
-  fresh read on what founders are struggling with, or on a weekly cadence. Read-only, never posts.
+  (content angle, keyword idea, promote-your-own-thing, or propose-a-new-skill) and a drafted artifact.
+  Use when you want a fresh read on what founders are struggling with, or on a weekly cadence.
+  Read-only, never posts.
 ---
 
 # Founder Pain Miner
@@ -31,8 +32,8 @@ Open [references/config.md](references/config.md) and set:
 2. **Extract.** For each post, write the underlying problem in one line (the pain, not the topic), and record its frequency signal: upvotes, comments, and whether the same pain shows up in more than one community.
 3. **Cluster.** Group posts into recurring pain themes. A theme is a pain that shows up more than once, not a single viral post. Merge near-duplicates, discard one-offs.
 4. **Rank.** Score each theme by frequency plus recency plus cross-community recurrence, using the rubric in [references/scoring.md](references/scoring.md). Check `data/theme-history.md`: a theme that appeared in prior weeks gets a recurrence bonus. Keep the top 5-8.
-5. **Map a disposition** for each theme using [references/dispositions.md](references/dispositions.md): content angle (default), keyword idea, or promote-your-own-thing (only if you configured your own products).
-6. **Draft** the artifact each disposition calls for: a content angle, a keyword row, or a promote note. Write hooks in your voice (see config), never hype.
+5. **Map a disposition** for each theme using [references/dispositions.md](references/dispositions.md): content angle (default), keyword idea, promote-your-own-thing (only if you configured your own products), or propose-a-new-skill (only when a high-scoring pain keeps recurring and nothing in tier 2 or 3 covers it).
+6. **Draft** the artifact each disposition calls for: a content angle, a keyword row, a promote note, or a skill proposal appended to `data/skill-proposals.md`. Write hooks in your voice (see config), never hype.
 7. **Write the report** using the template in [references/dispositions.md](references/dispositions.md), and save it to `data/reports/founder-pain-report-<YYYY-MM-DD>.md`.
 8. **Append keyword rows** to `data/keyword-tracker.csv` so recurring searchable pains accumulate over time.
 9. **Update history.** Append this week's themes to `data/theme-history.md` with their scores, so next week can measure recurrence.
@@ -51,4 +52,4 @@ One weekly report. For each of the top 5-8 themes: the pain in one line, 2-3 rep
 
 ## Related
 
-Feeds the rest of the kit: content angles feed `build-in-public-engine`, and the pains it surfaces are what the tier 2 and tier 3 skills solve.
+Feeds the rest of the kit: content angles feed `build-in-public-engine`, and the pains it surfaces are what the tier 2 and tier 3 skills solve. When it keeps finding a pain nothing in tier 2 or 3 covers, it proposes the kit's next skill in `data/skill-proposals.md`, which is how the kit grows.
