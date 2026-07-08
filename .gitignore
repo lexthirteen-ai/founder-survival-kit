@@ -1,0 +1,17 @@
+# Local agent instructions (references private workspace paths)
+CLAUDE.md
+
+# Local run data (keep the tracked seed files, ignore local writes)
+skills/founder-pain-miner/data/*.local.*
+skills/founder-pain-miner/data/reports/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Environment
+.env
+.env.*

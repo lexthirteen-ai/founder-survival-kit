@@ -1,0 +1,42 @@
+<svg viewBox="0 0 680 480" xmlns="http://www.w3.org/2000/svg" role="img" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+<title>Founder Survival Kit system map</title>
+<desc>A four-tier loop: sense pains with the miner, build safely, get users and a moat, grow with build-in-public, and trust loops back as the moat that a clone cannot copy.</desc>
+<defs>
+<marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#94a3b8" stroke-width="1.5"/></marker>
+<marker id="art" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#0d9488" stroke-width="1.7"/></marker>
+</defs>
+<rect x="3" y="3" width="674" height="474" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
+<text x="28" y="36" font-size="19" font-weight="600" fill="#0f172a">one system, not seven fixes</text>
+<text x="28" y="58" font-size="12.5" fill="#475569">every pain is the same shift: building got cheap, so everything around it got hard</text>
+<g>
+<rect x="40" y="90" width="548" height="62" rx="10" fill="#0d9488"/>
+<text x="58" y="116" font-size="14" font-weight="600" fill="#ffffff">1 · sense what founders actually need</text>
+<text x="58" y="137" font-size="12.5" fill="#e6fffb">founder-pain-miner ranks the recurring pains every week</text>
+<text x="570" y="116" font-size="12" fill="#c7fdf3" text-anchor="end">agent</text>
+</g>
+<line x1="314" y1="152" x2="314" y2="167" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#ar)"/>
+<g>
+<rect x="40" y="170" width="548" height="80" rx="10" fill="#2563eb"/>
+<text x="58" y="196" font-size="14" font-weight="600" fill="#ffffff">2 · build it without losing or breaking it</text>
+<text x="58" y="218" font-size="12.5" fill="#dbe6ff">save-your-work   ·   make ai code legible</text>
+<text x="58" y="238" font-size="12.5" fill="#dbe6ff">prelaunch security pass   ·   ship it for real</text>
+<text x="570" y="196" font-size="12" fill="#c4d6ff" text-anchor="end">skills</text>
+</g>
+<line x1="314" y1="250" x2="314" y2="265" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#ar)"/>
+<g>
+<rect x="40" y="268" width="548" height="80" rx="10" fill="#7c3aed"/>
+<text x="58" y="294" font-size="14" font-weight="600" fill="#ffffff">3 · get the first users, and a real moat</text>
+<text x="58" y="316" font-size="12.5" fill="#ece0ff">first-ten-users   ·   launch that converts</text>
+<text x="58" y="336" font-size="12.5" fill="#ece0ff">moat-finder, defensibility a clone cannot copy</text>
+<text x="570" y="294" font-size="12" fill="#dcc9ff" text-anchor="end">skills</text>
+</g>
+<line x1="314" y1="348" x2="314" y2="363" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#ar)"/>
+<g>
+<rect x="40" y="366" width="548" height="62" rx="10" fill="#475569"/>
+<text x="58" y="392" font-size="14" font-weight="600" fill="#ffffff">4 · grow</text>
+<text x="58" y="413" font-size="12.5" fill="#dbe2ea">build-in-public-engine turns every step into honest proof</text>
+<text x="570" y="392" font-size="12" fill="#cbd5e1" text-anchor="end">skill</text>
+</g>
+<path d="M40,400 L20,400 L20,121 L38,121" fill="none" stroke="#0d9488" stroke-width="1.7" marker-end="url(#art)"/>
+<text x="13" y="262" font-size="11.5" font-weight="600" fill="#0d9488" text-anchor="middle" transform="rotate(-90 13 262)">trust becomes the moat</text>
+</svg>
